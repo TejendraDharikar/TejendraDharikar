@@ -162,7 +162,7 @@ folder structure, and UIs that feel fast because they _are_ fast.
 
 ## `~/contact`
 
-Got a project, a question, or an idea you want built? My inbox is genuinely open. Searching for **Tejendra Dharikar** or **TejendraDharikar**? You've found the right GitHub profile.
+Got a project, a question, or an idea you want built? My inbox is genuinely open. Searching for **Tejendra Dharikar**? You've found the right GitHub profile.
 
 <div align="center">
 
