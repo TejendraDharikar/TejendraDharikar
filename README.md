@@ -4,7 +4,12 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E40AF,100:06B6D4&height=180&section=header&text=Tejendra%20Dharikar&fontSize=48&fontColor=ffffff&fontAlignY=32&desc=Full-Stack%20Developer%20%E2%80%A2%20Nepal&descAlignY=54&descSize=16" width="100%" alt="Tejendra Dharikar — Full-Stack Developer from Nepal" />
 
+# Tejendra Dharikar
+
 ### Full-Stack Developer building fast, production-ready web apps with TypeScript, React, Next.js &amp; Node.js
+
+[tejendradharikar.com.np](https://tejendradharikar.com.np) · [LinkedIn](https://www.linkedin.com/in/tejendra-dharikar/)
+
 
 <p>
   <a href="https://tejendradharikar.com.np"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio website" /></a>
