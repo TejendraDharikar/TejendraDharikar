@@ -8,7 +8,7 @@
 
 ### Full-Stack Developer building fast, production-ready web apps with TypeScript, React, Next.js &amp; Node.js
 
-[tejendradharikar.com.np](https://tejendradharikar.com.np) · [LinkedIn](https://www.linkedin.com/in/tejendra-dharikar/)
+[tejendradharikar.com.np](https://tejendradharikar.com.np) · [LinkedIn](https://www.linkedin.com/in/tejendra-dharikar/) · [X](https://x.com/TejendraDharikr)
 
 
 <p>
@@ -16,6 +16,7 @@
   <a href="https://www.linkedin.com/in/tejendra-dharikar/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
   <a href="mailto:tejendradharikar@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email contact" /></a>
   <a href="https://www.instagram.com/tejendradharikar/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram profile" /></a>
+    <a href="https://x.com/TejendraDharikr"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X profile" /></a>
 </p>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=06B6D4&center=true&vCenter=true&width=600&lines=Building+until+the+build+is+worth+shipping.;TypeScript+%7C+React+%7C+Next.js+%7C+Node.js;Focusing+%26+Grinding+%E2%80%94+one+commit+at+a+time." alt="Typing animation: Building until the build is worth shipping" />
