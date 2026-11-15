@@ -16,10 +16,14 @@
   <a href="https://www.linkedin.com/in/tejendra-dharikar/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
   <a href="mailto:tejendradharikar@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email contact" /></a>
   <a href="https://www.instagram.com/tejendradharikar/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram profile" /></a>
-    <a href="https://x.com/TejendraDharikr"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X profile" /></a>
+  <a href="https://x.com/TejendraDharikr"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X profile" /></a>
 </p>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=06B6D4&center=true&vCenter=true&width=600&lines=Building+until+the+build+is+worth+shipping.;TypeScript+%7C+React+%7C+Next.js+%7C+Node.js;Focusing+%26+Grinding+%E2%80%94+one+commit+at+a+time." alt="Typing animation: Building until the build is worth shipping" />
+
+<br />
+
+**Tejendra Dharikar** (GitHub: [@TejendraDharikar](https://github.com/TejendraDharikar)) is a Full-Stack Developer from Nepal, building with TypeScript, React, Next.js &amp; Node.js. This is the official GitHub profile of Tejendra Dharikar — explore projects, stats, and ways to connect below.
 
 <br />
 
@@ -49,10 +53,10 @@ const tejendra = {
 };
 ```
 
-I'm a developer who genuinely can't leave a problem alone. Most of what's on this profile started as
-"I wonder if I could build that" at 1 AM — a campus platform, a social app, a commerce frontend — and
-kept going until it actually worked. I care about clean state management, honest folder structure, and
-UIs that feel fast because they _are_ fast.
+Hi, I'm **Tejendra Dharikar** — a developer who genuinely can't leave a problem alone. Most of what's on
+this profile started as "I wonder if I could build that" at 1 AM — a campus platform, a social app, a
+commerce frontend — and kept going until it actually worked. I care about clean state management, honest
+folder structure, and UIs that feel fast because they _are_ fast.
 
 ---
 
@@ -123,9 +127,9 @@ UIs that feel fast because they _are_ fast.
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=TejendraDharikar&show_icons=true&hide_border=true&title_color=06B6D4&icon_color=06B6D4&text_color=9CA3AF&bg_color=0D1117&include_all_commits=true&rank_icon=github" alt="Tejendra Dharikar's GitHub stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TejendraDharikar&layout=compact&hide_border=true&title_color=06B6D4&text_color=9CA3AF&bg_color=0D1117&langs_count=8" alt="Most used languages" />
 
-<img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=TejendraDharikar&hide_border=true&background=0D1117&stroke=06B6D4&ring=06B6D4&fire=06B6D4&currStreakLabel=06B6D4&sideLabels=9CA3AF&dates=6B7280" alt="GitHub contribution streak" />
+<img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=TejendraDharikar&hide_border=true&background=0D1117&stroke=06B6D4&ring=06B6D4&fire=06B6D4&currStreakLabel=06B6D4&sideLabels=9CA3AF&dates=6B7280" alt="Tejendra Dharikar's GitHub contribution streak" />
 
-<img width="80%" src="https://github-profile-trophy.vercel.app/?username=TejendraDharikar&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub trophies" />
+<img width="80%" src="https://github-profile-trophy.vercel.app/?username=TejendraDharikar&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1" alt="Tejendra Dharikar's GitHub trophies" />
 
 </div>
 
@@ -158,7 +162,7 @@ UIs that feel fast because they _are_ fast.
 
 ## `~/contact`
 
-Got a project, a question, or an idea you want built? My inbox is genuinely open.
+Got a project, a question, or an idea you want built? My inbox is genuinely open. Searching for **Tejendra Dharikar** or **TejendraDharikar**? You've found the right GitHub profile.
 
 <div align="center">
 
