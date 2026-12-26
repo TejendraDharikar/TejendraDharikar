@@ -1,0 +1,24 @@
+name: Redraw ridge
+
+on:
+  schedule:
+    - cron: "30 0 * * 0" # Sundays, 06:15 in Nepal
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  redraw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/ridge.mjs
+      - name: Commit if the ridge changed
+        run: |
+          git add assets
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Redraw contribution ridge"
+          git push
